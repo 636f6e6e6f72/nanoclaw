@@ -4,6 +4,9 @@
 // discord
 import './discord.js';
 
+// imap
+import './imap.js';
+
 // gmail
 
 // slack
